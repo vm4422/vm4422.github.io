@@ -5,20 +5,23 @@ excerpt: "Vijayaraghavan Murali's webpage"
 author_profile: true
 ---
 
-I am an applied ML and software engineering researcher at [Meta](https://about.facebook.com/meta), working on developing AI-based solutions to industry-scale software engineering problems.
-My research aims to address practical problems in software development, such as code generation/synthesis, code review, bug attribution, root cause analysis, etc. using machine learning solutions.
-The projects I have worked on have found significant industrial impact at Meta.
+I am an applied AI and software engineering researcher at [Meta](https://about.facebook.com/meta), working on developing AI-based solutions to industry-scale software engineering problems.
+My research aims to address practical problems in software development, such as code generation/synthesis, code review, change risk assessment, root cause analysis, etc. using AI-based solutions.
+The projects I have worked on have found significant impact at Meta and the industry.
 
 <span id="publications">
 
 # Publications
 
+0. *A Preliminary Study on Explaining Risk of Code Changes using LLM-based Prediction Models*<br>
+   Yalin Liu, Kosay Jabre, Rui Abreu, Zachariah J Carmichael, Vijayaraghavan Murali, Akshay Patel, Jun Ge, Weiyan Sun, Cong Zhang, Audris Mockus, David Khavari, Peter Rigby, Nachiappan Nagappan<br>
+   **AIWare 2026** ([link](https://openreview.net/pdf?id=euQFotNAhw))
 0. *Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback*<br>
    Chandra Maddila, Adam Tait, Claire Chang, Daniel Cheng, Nauman Ahmad, Vijayaraghavan Murali, Marshall Roch, Arnaud Avondet, Aaron Meltzer, Victor Montalvao, Michael Hopko, Chris Waterson, Parth Thakkar, Renuka Fernandez, Kristian Kristensen, Sivan Barzily, Sherry Chen, Rui Abreu, Nachiappan Nagappan, Payam Shodjai, Killian Murphy, James Everingham, Aparna Ramani, Peter C. Rigby<br>
-   [arxiv](https://arxiv.org/abs/2507.18755) (2025)
+   **IEEE Transactions on Software Engineering 2026** ([arxiv](https://arxiv.org/abs/2507.18755))
 0. *AI-Assisted Fixes to Code Review Comments at Scale*<br>
    Chandra Maddila, Negar Ghorbani, James Saindon, Parth Thakkar, Vijayaraghavan Murali, Rui Abreu, Jingyue Shen, Brian Zhou, Nachiappan Nagappan, Peter C. Rigby<br>
-   [arxiv](https://arxiv.org/abs/2507.13499) (2025)
+   **FSE 2026 (Industry Track)** ([arxiv](https://arxiv.org/abs/2507.13499))
 0. *Moving Faster and Reducing Risk: Using LLMs in Release Deployment*<br>
    Rui Abreu, Vijayaraghavan Murali, Peter C Rigby, Chandra Maddila, Weiyan Sun, Jun Ge, Kaavya Chinniah, Audris Mockus, Megh Mehta, Nachiappan Nagappan<br>
    **ICSE 2025 (SEIP) - Distinguished Paper Award** ([arxiv](https://arxiv.org/abs/2410.06351))
@@ -96,32 +99,14 @@ The projects I have worked on have found significant industrial impact at Meta.
    **HPCC 2009**
 {: reversed="reversed"}
 
-<span id="blogs">
-
-# Blog Posts
-
-- [Minesweeper automates root cause analysis as a first-line defense against bugs](https://engineering.fb.com/2021/02/09/developer-tools/minesweeper/)
-- [CCSM: Scalable statistical anomaly detection to resolve app crashes faster](https://engineering.fb.com/2019/11/26/developer-tools/ccsm/)
-
-<span id="service">
-
-# Service
-
-- PLDI 2022
-- ISSTA 2020
-- CAV 2019
-- POPL 2015 (Artifact Committee)
-- FSE 2014 (Artifact Committee)
-
 <span id="bio">
 
 # Bio
 
-I have been a software engineer at Meta (Facebook) since 2018, where I work in developer infrastructure.
+I have been a research scientist at Meta (Facebook) since 2018, where I work in developer infrastructure.
 Before, I was a Research Scientist (postdoc) at Rice University from 2015-2018, working with [Swarat Chaudhuri](https://www.cs.utexas.edu/~swarat) and [Chris Jermaine](https://www.cs.rice.edu/~cmj4) on the Pliny project.
 Prior to that, I was a Ph.D. student at the [National University of Singapore](https://www.comp.nus.edu.sg) (NUS) from 2009-2014, advised by [Joxan Jaffar](https://www.comp.nus.edu.sg/~joxan).
 I interned at IBM Research India during my Ph.D., working with [Satish Chandra](https://sites.google.com/site/schandraacmorg).
-My Ph.D. background is originally in programming languages and formal methods, and I became familiar with machine learning during my postdoc at Rice.
 I obtained my B.Computing also from NUS in 2009.
 
 My hometown is Chennai in south India. Outside research, I enjoy video games, backyard gardening, and traveling.
