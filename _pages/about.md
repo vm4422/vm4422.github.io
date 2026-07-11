@@ -13,9 +13,12 @@ The projects I have worked on have found significant impact at Meta and the indu
 
 # Publications
 
+0. *REAP: Automatic Curation of Coding Agent Benchmarks from Interactive Production Usage*<br>
+   Smriti Jha, Matteo Paltenghi, Chandra Maddila, Vijayaraghavan Murali, Shubham Ugare, Satish Chandra<br>
+   **ASE 2026 (Industry showcase)** ([arxiv](https://arxiv.org/abs/2604.01527))
 0. *A Preliminary Study on Explaining Risk of Code Changes using LLM-based Prediction Models*<br>
    Yalin Liu, Kosay Jabre, Rui Abreu, Zachariah J Carmichael, Vijayaraghavan Murali, Akshay Patel, Jun Ge, Weiyan Sun, Cong Zhang, Audris Mockus, David Khavari, Peter Rigby, Nachiappan Nagappan<br>
-   **AIWare 2026** ([link](https://openreview.net/pdf?id=euQFotNAhw))
+   **AIWare 2026** ([arxiv](https://arxiv.org/abs/2607.02782))
 0. *Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback*<br>
    Chandra Maddila, Adam Tait, Claire Chang, Daniel Cheng, Nauman Ahmad, Vijayaraghavan Murali, Marshall Roch, Arnaud Avondet, Aaron Meltzer, Victor Montalvao, Michael Hopko, Chris Waterson, Parth Thakkar, Renuka Fernandez, Kristian Kristensen, Sivan Barzily, Sherry Chen, Rui Abreu, Nachiappan Nagappan, Payam Shodjai, Killian Murphy, James Everingham, Aparna Ramani, Peter C. Rigby<br>
    **IEEE Transactions on Software Engineering 2026** ([arxiv](https://arxiv.org/abs/2507.18755))
