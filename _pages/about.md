@@ -13,6 +13,9 @@ The projects I have worked on have found significant impact at Meta and the indu
 
 # Publications
 
+0. *Reusing Software Risk Models for Aligned Risks: A Study of Outages and Build Breakages*<br>
+   Luther James, Audris Mockus, Rui Abreu, Ketan Ambati, Joseph Friesen, Xiang Gao, David Khavari, Mateusz Machalica, Leon Ming, Vladimir Molchanov, Vijayaraghavan Murali, Brandon Reznicek, Davis Rollman, Babak Shakibi, Justin Wang, Chen Xie, Kenneth Xu, Yuan Xu and Nachiappan Nagappan
+   **Under review**
 0. *REAP: Automatic Curation of Coding Agent Benchmarks from Interactive Production Usage*<br>
    Smriti Jha, Matteo Paltenghi, Chandra Maddila, Vijayaraghavan Murali, Shubham Ugare, Satish Chandra<br>
    **ASE 2026 (Industry showcase)** ([arxiv](https://arxiv.org/abs/2604.01527))
